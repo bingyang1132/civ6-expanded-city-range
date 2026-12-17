@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<!-- Setup option, Gathering Storm rules only. Written to the game configuration as
+	     CITYRANGE_RINGS (integer 3/4/5, default 4) and saved with the game; in
+	     multiplayer the host's value is used. A game without the value plays with 3. -->
+	<Parameters>
+		<Row Key1="Ruleset" Key2="RULESET_EXPANSION_2" ParameterId="CityRangeRings"
+			Name="LOC_CITYRANGE_RINGS_NAME" Description="LOC_CITYRANGE_RINGS_DESC"
+			Domain="CityRangeRingCount" Hash="0" DefaultValue="4" ConfigurationGroup="Game"
+			ConfigurationId="CITYRANGE_RINGS" GroupId="AdvancedOptions" SortIndex="2520"/>
+	</Parameters>
+	<DomainValues>
+		<Row Domain="CityRangeRingCount" Value="3" Name="LOC_CITYRANGE_RINGS_3" Description="LOC_CITYRANGE_RINGS_3_DESC" SortIndex="10"/>
+		<Row Domain="CityRangeRingCount" Value="4" Name="LOC_CITYRANGE_RINGS_4" Description="LOC_CITYRANGE_RINGS_4_DESC" SortIndex="20"/>
+		<Row Domain="CityRangeRingCount" Value="5" Name="LOC_CITYRANGE_RINGS_5" Description="LOC_CITYRANGE_RINGS_5_DESC" SortIndex="30"/>
+	</DomainValues>
+</GameData>

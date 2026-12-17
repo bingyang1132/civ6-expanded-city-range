@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CityRange - Expanded City Range (Compatible) / 城市范围扩展（兼容版）: adjustable city work range. Needs Gathering Storm and Civ6DllLoader
+     (the loader DLLs are copied into Binaries/Win64 by build.cmd). -->
+<Mod id="bd34f631-0f22-4a63-b3bb-015faf3dd5a8" version="1">
+	<Properties>
+		<Name>LOC_CITYRANGE_MOD_NAME</Name>
+		<Teaser>LOC_CITYRANGE_MOD_TEASER</Teaser>
+		<Description>LOC_CITYRANGE_MOD_DESCRIPTION</Description>
+		<Authors>bingyang1132</Authors>
+		<CompatibleVersions>2.0</CompatibleVersions>
+		<AffectsSavedGames>1</AffectsSavedGames>
+	</Properties>
+	<Dependencies>
+		<Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="LOC_EXPANSION2_MOD_TITLE"/>
+	</Dependencies>
+	<ActionCriteria>
+		<Criteria id="CityRange_Expansion2">
+			<GameCoreInUse>Expansion2</GameCoreInUse>
+		</Criteria>
+	</ActionCriteria>
+	<FrontEndActions>
+		<UpdateDatabase id="CityRange_Config">
+			<File>Config/CityRange_Config.xml</File>
+			<File>Config/CityRange_LoaderShell.sql</File>
+		</UpdateDatabase>
+		<UpdateText id="CityRange_ConfigText">
+			<File>Text/CityRange_Text.xml</File>
+		</UpdateText>
+	</FrontEndActions>
+	<InGameActions>
+		<UpdateText id="CityRange_InGameText" criteria="CityRange_Expansion2">
+			<File>Text/CityRange_Text.xml</File>
+		</UpdateText>
+	</InGameActions>
+	<LocalizedText>
+		<Text id="LOC_CITYRANGE_MOD_NAME">
+			<en_US>Expanded City Range (Compatible)</en_US>
+			<zh_Hans_CN>城市范围扩展（兼容版）</zh_Hans_CN>
+		</Text>
+		<Text id="LOC_CITYRANGE_MOD_TEASER">
+			<en_US>Cities work, buy and build on tiles up to 4 (or 5) rings away.</en_US>
+			<zh_Hans_CN>城市可在 4 环（或 5 环）以内工作、购买单元格和建造。</zh_Hans_CN>
+		</Text>
+		<Text id="LOC_CITYRANGE_MOD_DESCRIPTION">
+			<en_US>Adds the game setting "City Work Range (Rings)": 3 (base game), 4 (default) or 5. Citizens can work, the city can buy, and districts and wonders can be placed on owned tiles within that range, for human players and the AI. Conditions that check what a city has "in its borders" without naming a distance follow the setting; conditions that name a distance (for example "within 3 tiles") keep it. Culture border growth and minimum city distance are unchanged. Requires Gathering Storm and Civ6DllLoader (included). All players in a multiplayer game need the same mods; the host's setting applies.[NEWLINE][NEWLINE]Compatibility: works together with HD (和而不同). Known limits: some HD scripts (for example the handling after resources are placed on a player's tiles) only look at tiles within 3 rings, and the builder lens of the third-party mod More Lenses shows tiles beyond 3 rings in grey. That is their code and does not affect what this mod does. Bonuses that count tiles (for example buildings and beliefs that give yields per Coast or Desert tile) grow with the number of rings.[NEWLINE][NEWLINE]Author: bingyang1132</en_US>
+			<zh_Hans_CN>新增开局设置“城市工作范围（环数）”：3（原版）、4（默认）或 5。在该范围内的己方单元格上，市民可以工作、城市可以购买、可以放置区域和奇观，人类玩家和 AI 都适用。判断城市“境内”有什么、没有写明格数的条件跟随该设置；写明了格数的条件（例如“3个单元格范围内”）保持原样。文化边界扩张和城市最小间距不变。需要“风云变幻”和 Civ6DllLoader（已附带）。多人游戏中所有玩家需启用相同的模组，以主机设置为准。[NEWLINE][NEWLINE]兼容性：可与“和而不同”（HD）一起使用。已知限制：HD 的部分脚本（例如在玩家地块上生成资源后的处理）只照顾 3 环内的格子；第三方模组 More Lenses 的建造者透镜会把 3 环外显示为灰色。这些是对方的代码，不影响本模组的功能。按格子计数的加成（例如按海岸、沙漠格子数给产出的建筑和信仰）会随环数变大。[NEWLINE][NEWLINE]作者：bingyang1132</zh_Hans_CN>
+		</Text>
+	</LocalizedText>
+	<Files>
+		<File>Config/CityRange_Config.xml</File>
+		<File>Config/CityRange_LoaderShell.sql</File>
+		<File>Text/CityRange_Text.xml</File>
+		<File>Binaries/Win64/GameCore_XP2_Shell_FinalRelease.dll</File>
+		<File>Binaries/Win64/Civ6DllLoader.runtime.dll</File>
+		<File>Binaries/Win64/Plugins/GameCore/CityRange.dll</File>
+	</Files>
+</Mod>

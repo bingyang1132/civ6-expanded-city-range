@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<LocalizedText>
+		<Replace Tag="LOC_CITYRANGE_RINGS_NAME" Language="en_US"><Text>City Work Range (Rings)</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_DESC" Language="en_US"><Text>How far from the city center citizens can work, the city can buy tiles, and districts and wonders can be placed. Culture border growth is not changed.</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_3" Language="en_US"><Text>3 Rings (Base Game)</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_3_DESC" Language="en_US"><Text>Same as the base game.</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_4" Language="en_US"><Text>4 Rings</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_4_DESC" Language="en_US"><Text>Up to 61 tiles per city.</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_5" Language="en_US"><Text>5 Rings</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_5_DESC" Language="en_US"><Text>Up to 91 tiles per city.</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_NAME" Language="zh_Hans_CN"><Text>城市工作范围（环数）</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_DESC" Language="zh_Hans_CN"><Text>市民可工作、城市可购买单元格、可放置区域和奇观的最远距离（距市中心）。不改变文化边界扩张。</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_3" Language="zh_Hans_CN"><Text>3 环（原版）</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_3_DESC" Language="zh_Hans_CN"><Text>与原版相同。</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_4" Language="zh_Hans_CN"><Text>4 环</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_4_DESC" Language="zh_Hans_CN"><Text>每座城市最多 61 个单元格。</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_5" Language="zh_Hans_CN"><Text>5 环</Text></Replace>
+		<Replace Tag="LOC_CITYRANGE_RINGS_5_DESC" Language="zh_Hans_CN"><Text>每座城市最多 91 个单元格。</Text></Replace>
+	</LocalizedText>
+</GameData>

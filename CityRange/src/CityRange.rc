@@ -1,0 +1,8 @@
+#define CR_NAME "CityRange"
+#define CR_FILE "CityRange.dll"
+#define CR_DESC "CityRange GameCore plugin: Expanded City Range (Compatible)"
+#define CR_VER_MAJOR 1
+#define CR_VER_MINOR 1
+#define CR_VER_PATCH 0
+#define CR_VER_STR "1.1.0"
+#include "version.rc"
