@@ -60,7 +60,7 @@ Thanks to PhantomJ_M for their contributions to the mod community. PhantomJ_M's 
 
 Civ6DllLoader's shell and runtime are included with the loader author's permission (unchanged, see [THIRD_PARTY_Civ6DllLoader.txt](THIRD_PARTY_Civ6DllLoader.txt)): <https://github.com/sociometry/Civ6DllLoader>.
 
-Thanks to Claude for its help.
+Thanks to Claude for its help. This credit is for the work itself and is not an endorsement of any company.
 
 ## Building from source
 
